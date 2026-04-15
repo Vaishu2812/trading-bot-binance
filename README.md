@@ -20,7 +20,7 @@ The application is designed with a clean and modular structure, including proper
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * Python 3.x
 * python-binance
@@ -93,7 +93,7 @@ python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price
 ##  Sample Output
 
 ```
-📌 Order Request Summary
+ Order Request Summary
 ----------------------------
 Symbol   : BTCUSDT
 Side     : BUY
