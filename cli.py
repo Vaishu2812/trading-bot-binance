@@ -10,9 +10,6 @@ from bot.logging_config import setup_logger
 
 API_KEY = os.getenv("BINANCE_API_KEY")
 API_SECRET = os.getenv("BINANCE_API_SECRET")
-#API_KEY = "P1y1MvzWsjZrcuuUsyT6G6y0bBQrIISrTkxw3Gjq0PtnOLBdx0hSZjo398nDZhMS"
-#API_SECRET = "8DSFWT2P1TVolu6t1ap17UrxSaLwZY5AORPejVgbPO5CrIqd6dgHEaFgxMLEZg5J"
-
 
 def main():
     setup_logger()
